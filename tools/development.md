@@ -44,6 +44,7 @@ Git, code search, static analysis, refactoring, testing, and benchmarking. The t
 - **[agent-qa](https://github.com/vostride/agent-qa)** - run natural-language web and mobile tests from the CLI; returns test-result exit codes and reuses execution memory to adapt to UI changes.
 - **[loadtest](https://github.com/alexfernandez/loadtest)** - run HTTP load tests from the CLI.
 - **[grex](https://github.com/pemistahl/grex)** - generate a regex from example strings.
+- **[Zipline CLI](https://zipline.fast/docs/for-agents)** - find failed GitHub Actions runs on Zipline's hosted runners, grep job logs, rerun and wait; JSON output and exit codes.
 
 ## Watch & benchmark
 
